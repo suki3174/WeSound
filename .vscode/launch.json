@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-WesoundApplication<wesound>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "wesound.wesound.WesoundApplication",
+            "projectName": "wesound",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
